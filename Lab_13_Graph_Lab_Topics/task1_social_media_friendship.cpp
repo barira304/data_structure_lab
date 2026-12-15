@@ -14,7 +14,7 @@ public:
     void display() {
         for (int i = 0; i < 5; i++) {
             cout << names[i] << " is friends with: ";
-            for (string friendName :users[i]) cout << friendName << " ";
+            for (string friendName : users[i]) cout << friendName << " ";
             cout << endl;
         }
     }
